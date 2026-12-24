@@ -4,6 +4,7 @@
   "private": true,
   "description": "Keep student records, enter marks and attendance, and see GPAs update at once.",
   "author": "atikurNSU",
+  "license": "MIT",
   "scripts": {
     "start": "node --disable-warning=ExperimentalWarning server.js",
     "test": "node --disable-warning=ExperimentalWarning --test"

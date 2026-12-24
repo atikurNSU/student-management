@@ -47,3 +47,7 @@ The page sends its data to `/api/state` after each change, and the server saves 
 Owner: [atikurNSU](https://github.com/atikurNSU)
 
 All students are fictional.
+
+## License
+
+[MIT](LICENSE)
